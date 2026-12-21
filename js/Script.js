@@ -17,11 +17,11 @@
             if (distance <= 0) {
                 document.body.classList.remove("final-countdown");
                 titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
-                daysEl.innerText = "00";
-                hoursEl.innerText = "00";
-                minutesEl.innerText = "00";
-                secondsEl.innerText = "00";
-                clearInterval(timer);
+                targetDate = new Date("2028-01-01T00:00:00+08:00").getTime();
+                daysEl.style.fontSize = "14rem";
+                hoursEl.style.fontSize = "14rem";
+                minutesEl.style.fontSize = "14rem";
+                secondsEl.style.fontSize = "14rem";
                 startFireworks();
                 return;
             }
@@ -33,17 +33,6 @@
             if (totalSecondsLeft <= 10) {
                 document.body.classList.add("final-countdown");
                 secondsEl.innerText = totalSecondsLeft;
-                setTimeout (() => {
-                clearInterval(timer);
-                targetDate = new Date("2028-01-01T00:00:00+08:00").getTime();
-                updateCountdown();
-                setInterval(updateCountdown, 200);
-                daysEl.style.fontSize = "14rem";
-                hoursEl.style.fontSize = "14rem";
-                minutesEl.style.fontSize = "14rem";
-                secondsEl.style.fontSize = "14rem";
-            }, 10001
-            )
             } else {
                 document.body.classList.remove("final-countdown");
                 const days = Math.floor(distance / (1000 * 60 * 60 * 24));
