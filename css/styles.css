@@ -6,8 +6,14 @@
         }
 
         body {
-            background: linear-gradient(135deg, #090d16, #111c2d, #1c2e4a);
-            color: #ffffff;
+            background-image: linear-gradient(rgba(10, 15, 28, 0.5), rgba(10, 15, 28, 0.7)), url("../images/Secana_Logo.png");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            backdrop-filter: blur(1px);
+            -webkit-backdrop-filter: blur(1px);
+            color: #fff;
+            text-shadow: 0 .3rem .3rem #0f0f0f;
             height: 100vh;
             overflow: hidden;
             display: flex;
@@ -33,20 +39,20 @@
             position: relative;
             z-index: 2;
             width: 100%;
-            max-width: 900px;
             transition: all 0.4s ease;
         }
 
         h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
+            font-size: 4rem;
+            margin-bottom: 2.5rem;
             letter-spacing: 2px;
         }
 
         p.subtitle {
-            font-size: 1.1rem;
-            color: #cbd5e1;
-            margin-bottom: 40px;
+            font-size: 2.1rem;
+            font-weight: 700;
+            color: #fffafa;
+            margin-bottom: 4rem;
         }
 
         .countdown-container {
@@ -70,13 +76,13 @@
 
         .time-box span {
             display: block;
-            font-size: 3.5rem;
+            font-size: 6rem;
             font-weight: bold;
-            color: #38bdf8;
+            color: #e1eff4;
         }
 
         .time-box small {
-            font-size: 0.9rem;
+            font-size: 1.5rem;
             text-transform: uppercase;
             letter-spacing: 1px;
             color: #e2e8f0;
@@ -95,10 +101,10 @@
         }
 
         body.final-countdown #seconds {
-            font-size: clamp(9rem, 32vw, 22rem);
+            font-size: clamp(15rem, 32vw, 30rem);
             line-height: 1;
-            color: #facc15;
-            text-shadow: 0 0 40px rgba(250, 204, 21, 0.55);
+            color: #ffffff;
+            text-shadow: 0 0 40px rgba(0, 0, 0, 0.55);
             animation: pulsePop 1s ease-in-out infinite;
         }
 
@@ -111,17 +117,7 @@
             50%  { transform: scale(0.95); opacity: 0.85; }
             100% { transform: scale(1); opacity: 1; }
         }
-
-        /* Pesan Tahun Baru setelah selesai */
-        #message {
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: bold;
-            color: #facc15;
-            margin-top: 35px;
-            display: none;
-            text-shadow: 0 0 20px rgba(250, 204, 21, 0.45);
-        }
-
+     
         /* Tombol uji coba kecil */
         .test-btn {
             position: fixed;

@@ -7,7 +7,6 @@
         const hoursEl = document.getElementById("hours");
         const minutesEl = document.getElementById("minutes");
         const secondsEl = document.getElementById("seconds");
-        const messageEl = document.getElementById("message");
         const titleEl = document.getElementById("title");
 
         function updateCountdown() {
@@ -17,12 +16,11 @@
             // Jika waktu habis (<= 0): kembalikan tata letak semula + nyalakan kembang api
             if (distance <= 0) {
                 document.body.classList.remove("final-countdown");
-                titleEl.innerText = "Tahun Baru 2027 Telah Tiba";
+                titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
                 daysEl.innerText = "00";
                 hoursEl.innerText = "00";
                 minutesEl.innerText = "00";
                 secondsEl.innerText = "00";
-                messageEl.style.display = "block";
                 clearInterval(timer);
                 startFireworks();
                 return;
@@ -60,8 +58,7 @@
             rockets.length = 0;
             ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-            messageEl.style.display = "none";
-            titleEl.innerText = "Menuju Tahun Baru 2027";
+            titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
             targetDate = Date.now() + 10000;
             clearInterval(timer);
             updateCountdown();
