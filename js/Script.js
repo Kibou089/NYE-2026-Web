@@ -8,7 +8,7 @@
         const minutesEl = document.getElementById("minutes");
         const secondsEl = document.getElementById("seconds");
         const titleEl = document.getElementById("title");
-
+        
         function updateCountdown() {
             const now = Date.now();
             const distance = targetDate - now;
@@ -17,12 +17,14 @@
             if (distance <= 0) {
                 document.body.classList.remove("final-countdown");
                 titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
-                targetDate = new Date("2028-01-01T00:00:00+08:00").getTime();
                 daysEl.style.fontSize = "14rem";
                 hoursEl.style.fontSize = "14rem";
                 minutesEl.style.fontSize = "14rem";
                 secondsEl.style.fontSize = "14rem";
                 startFireworks();
+                clearInterval(timer);
+                timeNow();
+                setInterval(timeNow, 200);
                 return;
             }
 
@@ -46,6 +48,16 @@
                 secondsEl.innerText = String(seconds).padStart(2, '0');
             }
         }
+
+        // Jam saat ini
+         function timeNow() {
+                const now = new Date();
+                daysEl.innerText = "000";
+                hoursEl.innerText = String(now.getHours()).padStart(2, '0');
+                minutesEl.innerText = String(now.getMinutes()).padStart(2, '0');
+                secondsEl.innerText = String(now.getSeconds()).padStart(2, '0');
+        }
+
 
         // Jalankan countdown
         updateCountdown();
