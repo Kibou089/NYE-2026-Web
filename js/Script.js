@@ -33,6 +33,17 @@
             if (totalSecondsLeft <= 10) {
                 document.body.classList.add("final-countdown");
                 secondsEl.innerText = totalSecondsLeft;
+                setTimeout (() => {
+                clearInterval(timer);
+                targetDate = new Date("2028-01-01T00:00:00+08:00").getTime();
+                updateCountdown();
+                setInterval(updateCountdown, 200);
+                daysEl.style.fontSize = "14rem";
+                hoursEl.style.fontSize = "14rem";
+                minutesEl.style.fontSize = "14rem";
+                secondsEl.style.fontSize = "14rem";
+            }, 10001
+            )
             } else {
                 document.body.classList.remove("final-countdown");
                 const days = Math.floor(distance / (1000 * 60 * 60 * 24));
@@ -160,7 +171,7 @@
         }
 
         function startFireworks() {
-            if (fireworksActive) return;
+            if (fireworksActive)return;
             fireworksActive = true;
             // Tembakkan 3 roket pertama secara langsung biar meriah di detik 0
             createRocket();
