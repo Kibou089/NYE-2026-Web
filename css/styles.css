@@ -1,3 +1,4 @@
+/* Dasar: HP (mobile-first) */
 * {
   margin: 0;
   padding: 0;
@@ -45,13 +46,13 @@ canvas#fireworks {
 }
 
 h1 {
-  font-size: 4rem;
+  font-size: 2.5rem;
   margin-bottom: 2.5rem;
   letter-spacing: 2px;
 }
 
 p.subtitle {
-  font-size: 2.1rem;
+  font-size: 1.5rem;
   font-weight: 700;
   color: #fffafa;
   margin-bottom: 4rem;
@@ -68,7 +69,7 @@ p.subtitle {
 .time-box {
   background: rgba(0, 0, 0, 0.4);
   backdrop-filter: blur(10px);
-  padding: 20px 30px;
+  padding: 0.3rem 1rem;
   border-radius: 15px;
   min-width: 120px;
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -78,13 +79,13 @@ p.subtitle {
 
 .time-box span {
   display: block;
-  font-size: 16rem;
+  font-size: 4rem;
   font-weight: bold;
   color: #e1eff4;
 }
 
 .time-box small {
-  font-size: 3rem;
+  font-size: 1.2rem;
   text-transform: uppercase;
   letter-spacing: 1px;
   color: #e2e8f0;
@@ -152,50 +153,42 @@ body.final-countdown #sec-box small {
 /* Responsive */
 
 /* Tablet portrait & layar sedang */
-@media (max-width: 640px) {
+@media (min-width: 640px) {
   h1 {
-    font-size: 3rem;
+    font-size: 4rem;
   }
 
   p.subtitle {
-    font-size: 1.5rem;
+    font-size: 2.1rem;
   }
-
   .time-box {
-    padding: 0.5rem;
-    min-width: 40vw;
+    padding: 20px 30px;
   }
-
   .time-box span {
-    font-size: 0.1rem;
+    font-size: 10rem;
   }
-
   .time-box small {
-    font-size: 1rem;
+    font-size: 3rem;
   }
 }
 
 /* Tablet landscape / laptop kecil */
-@media (max-width: 768px) {
-  p.subtitle {
-    font-size: 1.5rem;
+@media (min-width: 768px) {
+  .time-box span {
+    font-size: 12rem;
   }
 }
 
 /* Laptop / desktop standar */
-@media (max-width: 1024px) {
+@media (min-width: 1024px) {
   .time-box span {
-    font-size: 10rem;
-  }
-
-  .time-box small {
-    font-size: 1.5rem;
+    font-size: 14rem;
   }
 }
 
 /* Desktop lebar */
-@media (max-width: 1280px) {
+@media (min-width: 1280px) {
   .time-box span {
-    font-size: 10rem;
+    font-size: 16rem;
   }
 }
