@@ -16,7 +16,7 @@ function updateCountdown() {
   // Jika waktu habis (<= 0): kembalikan tata letak semula + nyalakan kembang api
   if (distance <= 0) {
     document.body.classList.remove("final-countdown");
-    titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
+    titleEl.innerText = "Happy New Year 2027";
     startFireworks();
     clearInterval(timer);
     timeNow();
@@ -67,7 +67,7 @@ document.getElementById("testBtn").addEventListener("click", () => {
   rockets.length = 0;
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-  titleEl.innerText = "🎉 Happy New Year 2027! 🎉";
+  titleEl.innerText = "Happy New Year 2027";
   targetDate = Date.now() + 10000;
   clearInterval(timer);
   updateCountdown();
