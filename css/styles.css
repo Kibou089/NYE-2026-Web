@@ -8,13 +8,13 @@
 
 body {
   background-image:
-    linear-gradient(rgba(10, 15, 28, 0.5), rgba(10, 15, 28, 0.7)),
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
     url("../images/Secana_Logo.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
   color: #fff;
   text-shadow: 0 0.3rem 0.3rem #0f0f0f;
   height: 100vh;
