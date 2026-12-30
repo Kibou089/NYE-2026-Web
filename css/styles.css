@@ -8,8 +8,8 @@
 
 body {
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
-    url("../images/Secana_Logo.png");
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../images/Countdown\ Background-01.jpeg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -199,6 +199,6 @@ body.final-countdown #sec-box small {
 /* Desktop lebar */
 @media (min-width: 1280px) {
   .time-box span {
-    font-size: 16rem;
+    font-size: 14rem;
   }
 }
