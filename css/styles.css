@@ -131,7 +131,7 @@ body.final-countdown #sec-box small {
 }
 
 /* Tombol uji coba kecil */
-.test-btn {
+/* .test-btn {
   position: fixed;
   top: 18px;
   bottom: auto;
@@ -149,7 +149,7 @@ body.final-countdown #sec-box small {
 
 .test-btn:hover {
   background: rgba(255, 255, 255, 0.2);
-}
+} */
 
 /* Responsive */
 

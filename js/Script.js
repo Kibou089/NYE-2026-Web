@@ -61,18 +61,18 @@ updateCountdown();
 timer = setInterval(updateCountdown, 200);
 
 // Tombol tes 10 detik terakhir
-document.getElementById("testBtn").addEventListener("click", () => {
-  fireworksActive = false;
-  particles.length = 0;
-  rockets.length = 0;
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
+// document.getElementById("testBtn").addEventListener("click", () => {
+//   fireworksActive = false;
+//   particles.length = 0;
+//   rockets.length = 0;
+//   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-  titleEl.innerText = "Happy New Year 2027";
-  targetDate = Date.now() + 10000;
-  clearInterval(timer);
-  updateCountdown();
-  timer = setInterval(updateCountdown, 200);
-});
+//   titleEl.innerText = "Happy New Year 2027";
+//   targetDate = Date.now() + 10000;
+//   clearInterval(timer);
+//   updateCountdown();
+//   timer = setInterval(updateCountdown, 200);
+// });
 
 // === ANIMASI KEMBANG API CANVAS ===
 const canvas = document.getElementById("fireworks");
